@@ -13,3 +13,7 @@ date-released: "2026-11-22"
 license: "Apache-2.0"
 repository-code: "https://github.com/BenFrohman/collatz-teaming-lemma"
 url: "https://doi.org/10.5281/zenodo.24451077"
+identifiers:
+  - type: doi
+    value: 10.5281/zenodo.23629485
+    description: 'Zenodo concept DOI (all versions): Negative Expected Drift Does Not Imply a Unique Attractor at 1: Eliahou Windows, Rhin Linear Forms in Logarithms, and the Collatz Teaming Lemma in Lean 4'
